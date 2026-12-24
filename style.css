@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.settings {
+    display: grid;
+    gap: 10px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.settings label {
+    font-weight: bold;
+}
+
+.settings select {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    background: #334155;
+    color: white;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    gap: 15px;
+}
+
+.score {
+    flex: 1;
+    background: #334155;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.score h2 {
+    color: #38bdf8;
+    margin-top: 8px;
+}
+
+#status {
+    margin: 20px 0;
+    color: #facc15;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background: #334155;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cell:hover:empty {
+    background: #475569;
+}
+
+.cell:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions button {
+    flex: 1;
+    padding: 12px 8px;
+    border: none;
+    border-radius: 8px;
+    background: #0284c7;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background: #0369a1;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 18px;
+    }
+
+    .cell {
+        font-size: 36px;
+    }
+}
